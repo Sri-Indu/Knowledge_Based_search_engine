@@ -7,10 +7,6 @@ This project implements a system to search across multiple text and PDF document
 - Creates embeddings and performs vector search
 - Synthesizes answers using LLM
 - Optional frontend for query submission & display
-
-## Demo
-*A demo video will be available soon.*
-
 ## Usage
 1. Clone this repository
 2. Install dependencies: `pip install -r requirements.txt`
